@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T00:11:53.075564+00:00",
+  "generated_at": "2026-12-02T17:40:28.153326+00:00",
   "next_expected_close": {
     "date": "2026-12-02",
     "utc": "2026-12-02T21:00:00+00:00"
   },
   "fx_usdkrw": {
     "date": "2026-12-02",
-    "rate": 1327.1801
+    "rate": 1325.21
   },
   "combined": {
     "cash": 14273.110000000006,
@@ -30,27 +30,8 @@
       "principal": 15000.0,
       "return_pct": -0.45886599999999966,
       "filled_buy": null,
-      "unfilled_buy_price": 40.660000000000004,
-      "sells": [
-        {
-          "slot": 4,
-          "sell_price": 45.67,
-          "qty": 43,
-          "reason": "loss_cut",
-          "buy_price": 48.76,
-          "profit": -136.97,
-          "profit_pct": -0.06337161607875297
-        },
-        {
-          "slot": 4,
-          "sell_price": 45.67,
-          "qty": 48,
-          "reason": "target",
-          "buy_price": 39.6,
-          "profit": 287.22,
-          "profit_pct": 0.15328282828282824
-        }
-      ],
+      "unfilled_buy_price": null,
+      "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
         "slot": 2,
@@ -94,18 +75,8 @@
       "principal": 15000.0,
       "return_pct": -0.3216626666666666,
       "filled_buy": null,
-      "unfilled_buy_price": 39.59,
-      "sells": [
-        {
-          "slot": 4,
-          "sell_price": 45.67,
-          "qty": 45,
-          "reason": "loss_cut",
-          "buy_price": 48.76,
-          "profit": -143.34,
-          "profit_pct": -0.06337161607875297
-        }
-      ],
+      "unfilled_buy_price": null,
+      "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
         "slot": 2,
