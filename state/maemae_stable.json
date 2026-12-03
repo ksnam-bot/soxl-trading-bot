@@ -1,40 +1,17 @@
 {
   "portfolio_id": "maemae_stable",
-  "as_of_date": "2026-12-02",
-  "cash": 6729.220000000001,
-  "total_shares": 78,
-  "open_positions": [
-    {
-      "slot": 4,
-      "buy_date": "2026-11-19",
-      "buy_price": 45.3,
-      "qty": 45,
-      "cost": 2038.5,
-      "buy_fee": 2.04,
-      "target_price": 46.44,
-      "cutoff_date": "2026-12-04",
-      "buy_round": null
-    },
-    {
-      "slot": 2,
-      "buy_date": "2026-12-02",
-      "buy_price": 42.1,
-      "qty": 33,
-      "cost": 1389.3,
-      "buy_fee": 1.39,
-      "target_price": 43.16,
-      "cutoff_date": "2026-12-16",
-      "buy_round": null
-    }
-  ],
+  "as_of_date": "2026-12-03",
+  "cash": 10439.79,
+  "total_shares": 0,
+  "open_positions": [],
   "pending_order": {
-    "slot": 3,
-    "order_price": 42.09,
-    "seed": 2032.09,
-    "for_date": "2026-12-03"
+    "slot": 1,
+    "order_price": 47.61,
+    "seed": 1043.979,
+    "for_date": "2026-12-04"
   },
-  "compounded_principal": 10160.449999999999,
-  "total_day_index": 60,
+  "compounded_principal": 10439.789999999999,
+  "total_day_index": 61,
   "round_seed_history": {},
   "round_profit_history": {},
   "history": [
@@ -634,6 +611,36 @@
       "qty": 33,
       "cost": 1389.3,
       "fee": 1.39
+    },
+    {
+      "date": "2026-12-03",
+      "type": "sell",
+      "slot": 4,
+      "buy_date": "2026-11-19",
+      "buy_price": 45.3,
+      "price": 47.62,
+      "qty": 45,
+      "proceeds": 2142.9,
+      "fee": 2.19,
+      "profit": 100.17,
+      "profit_pct": 0.051214,
+      "reason": "target",
+      "buy_round": null
+    },
+    {
+      "date": "2026-12-03",
+      "type": "sell",
+      "slot": 2,
+      "buy_date": "2026-12-02",
+      "buy_price": 42.1,
+      "price": 47.62,
+      "qty": 33,
+      "proceeds": 1571.46,
+      "fee": 1.6,
+      "profit": 179.17,
+      "profit_pct": 0.131116,
+      "reason": "target",
+      "buy_round": null
     }
   ],
   "equity_log": [
@@ -1056,6 +1063,13 @@
       "holding_value": 3283.8,
       "total_value": 10013.02,
       "return_pct": -0.332465
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 10439.79,
+      "holding_value": 0,
+      "total_value": 10439.79,
+      "return_pct": -0.304014
     }
   ]
 }

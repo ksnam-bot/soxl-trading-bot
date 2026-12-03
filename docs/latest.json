@@ -1,127 +1,131 @@
 {
-  "generated_at": "2026-12-03T00:54:08.839497+00:00",
+  "generated_at": "2026-12-03T21:39:02.985376+00:00",
   "next_expected_close": {
-    "date": "2026-12-03",
-    "utc": "2026-12-03T21:00:00+00:00"
+    "date": "2026-12-04",
+    "utc": "2026-12-04T21:00:00+00:00"
   },
   "fx_usdkrw": {
     "date": "2026-12-03",
-    "rate": 1323.12
+    "rate": 1318.24
   },
   "combined": {
-    "cash": 9721.760000000006,
-    "shares": 196,
-    "holding_value": 8251.6,
-    "total_value": 17973.360000000004,
+    "cash": 19045.750000000007,
+    "shares": 0,
+    "holding_value": 0,
+    "total_value": 19045.750000000007,
     "principal": 30000.0,
-    "return_pct": -0.40088799999999986
+    "return_pct": -0.3651416666666664
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-02",
-      "close": 42.1,
-      "shares": 118,
-      "cash": 2992.5400000000045,
-      "holding_value": 4967.8,
-      "total_value": 7960.340000000005,
+      "trading_date": "2026-12-03",
+      "close": 47.62,
+      "shares": 0,
+      "cash": 8605.960000000005,
+      "holding_value": 0,
+      "total_value": 8605.960000000005,
       "principal": 15000.0,
-      "return_pct": -0.4693106666666664,
+      "return_pct": -0.426269333333333,
       "filled_buy": null,
-      "unfilled_buy_price": null,
-      "sells": [],
-      "no_open_slot_today": false,
-      "pending_order": {
-        "slot": 3,
-        "for_date": "2026-12-03",
-        "ladder": [
-          {
-            "price": 43.230000000000004,
-            "qty": 69
-          },
-          {
-            "price": 38.86,
-            "qty": 8
-          },
-          {
-            "price": 35.2,
-            "qty": 8
-          }
-        ]
-      },
-      "open_positions": [
+      "unfilled_buy_price": 43.230000000000004,
+      "sells": [
         {
           "slot": 4,
-          "buy_date": "2026-11-19",
-          "buy_price": 45.3,
+          "sell_price": 47.62,
           "qty": 43,
-          "target_price": 46.53,
-          "cutoff_date": "2026-12-04"
+          "reason": "target",
+          "buy_price": 45.3,
+          "profit": 95.72,
+          "profit_pct": 0.051214128035319995
         },
         {
           "slot": 2,
-          "buy_date": "2026-12-02",
-          "buy_price": 42.1,
+          "sell_price": 47.62,
           "qty": 75,
-          "target_price": 43.24,
-          "cutoff_date": "2026-12-16"
+          "reason": "target",
+          "buy_price": 42.1,
+          "profit": 407.19,
+          "profit_pct": 0.13111638954869353
         }
-      ]
+      ],
+      "no_open_slot_today": false,
+      "pending_order": {
+        "slot": 1,
+        "for_date": "2026-12-04",
+        "ladder": [
+          {
+            "price": 52.38,
+            "qty": 60
+          },
+          {
+            "price": 47.17,
+            "qty": 7
+          },
+          {
+            "price": 42.71,
+            "qty": 7
+          }
+        ]
+      },
+      "open_positions": []
     },
     {
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-02",
-      "close": 42.1,
-      "shares": 78,
-      "cash": 6729.220000000001,
-      "holding_value": 3283.8,
-      "total_value": 10013.02,
+      "trading_date": "2026-12-03",
+      "close": 47.62,
+      "shares": 0,
+      "cash": 10439.79,
+      "holding_value": 0,
+      "total_value": 10439.79,
       "principal": 15000.0,
-      "return_pct": -0.3324653333333333,
+      "return_pct": -0.30401399999999995,
       "filled_buy": null,
-      "unfilled_buy_price": null,
-      "sells": [],
-      "no_open_slot_today": false,
-      "pending_order": {
-        "slot": 3,
-        "for_date": "2026-12-03",
-        "ladder": [
-          {
-            "price": 42.09,
-            "qty": 48
-          },
-          {
-            "price": 37.63,
-            "qty": 6
-          },
-          {
-            "price": 33.86,
-            "qty": 6
-          }
-        ]
-      },
-      "open_positions": [
+      "unfilled_buy_price": 42.09,
+      "sells": [
         {
           "slot": 4,
-          "buy_date": "2026-11-19",
-          "buy_price": 45.3,
+          "sell_price": 47.62,
           "qty": 45,
-          "target_price": 46.44,
-          "cutoff_date": "2026-12-04"
+          "reason": "target",
+          "buy_price": 45.3,
+          "profit": 100.17,
+          "profit_pct": 0.051214128035319995
         },
         {
           "slot": 2,
-          "buy_date": "2026-12-02",
-          "buy_price": 42.1,
+          "sell_price": 47.62,
           "qty": 33,
-          "target_price": 43.16,
-          "cutoff_date": "2026-12-16"
+          "reason": "target",
+          "buy_price": 42.1,
+          "profit": 179.17,
+          "profit_pct": 0.13111638954869353
         }
-      ]
+      ],
+      "no_open_slot_today": false,
+      "pending_order": {
+        "slot": 1,
+        "for_date": "2026-12-04",
+        "ladder": [
+          {
+            "price": 47.61,
+            "qty": 21
+          },
+          {
+            "price": 45.39,
+            "qty": 2
+          },
+          {
+            "price": 41.75,
+            "qty": 2
+          }
+        ]
+      },
+      "open_positions": []
     }
   ]
 }

@@ -1,40 +1,17 @@
 {
   "portfolio_id": "jong_aggressive",
-  "as_of_date": "2026-12-02",
-  "cash": 2992.5400000000045,
-  "total_shares": 118,
-  "open_positions": [
-    {
-      "slot": 4,
-      "buy_date": "2026-11-19",
-      "buy_price": 45.3,
-      "qty": 43,
-      "cost": 1947.9,
-      "buy_fee": 1.95,
-      "target_price": 46.53,
-      "cutoff_date": "2026-12-04",
-      "buy_round": 19
-    },
-    {
-      "slot": 2,
-      "buy_date": "2026-12-02",
-      "buy_price": 42.1,
-      "qty": 75,
-      "cost": 3157.5,
-      "buy_fee": 3.16,
-      "target_price": 43.24,
-      "cutoff_date": "2026-12-16",
-      "buy_round": 20
-    }
-  ],
+  "as_of_date": "2026-12-03",
+  "cash": 8605.960000000005,
+  "total_shares": 0,
+  "open_positions": [],
   "pending_order": {
-    "slot": 3,
-    "order_price": 43.230000000000004,
-    "seed": 2992.5400000000045,
-    "for_date": "2026-12-03"
+    "slot": 1,
+    "order_price": 52.38,
+    "seed": 3160.8614282857143,
+    "for_date": "2026-12-04"
   },
   "compounded_principal": null,
-  "total_day_index": 135,
+  "total_day_index": 136,
   "round_seed_history": {
     "11": 2653.635714,
     "12": 2721.771428285714,
@@ -57,7 +34,8 @@
     "16": -1642.5699999999997,
     "17": -1042.31,
     "18": -2071.04,
-    "19": 364.71000000000004
+    "19": 460.43000000000006,
+    "20": 407.19
   },
   "history": [
     {
@@ -878,6 +856,36 @@
       "qty": 75,
       "cost": 3157.5,
       "fee": 3.16
+    },
+    {
+      "date": "2026-12-03",
+      "type": "sell",
+      "slot": 4,
+      "buy_date": "2026-11-19",
+      "buy_price": 45.3,
+      "price": 47.62,
+      "qty": 43,
+      "proceeds": 2047.66,
+      "fee": 2.09,
+      "profit": 95.72,
+      "profit_pct": 0.051214,
+      "reason": "target",
+      "buy_round": 19
+    },
+    {
+      "date": "2026-12-03",
+      "type": "sell",
+      "slot": 2,
+      "buy_date": "2026-12-02",
+      "buy_price": 42.1,
+      "price": 47.62,
+      "qty": 75,
+      "proceeds": 3571.5,
+      "fee": 3.65,
+      "profit": 407.19,
+      "profit_pct": 0.131116,
+      "reason": "target",
+      "buy_round": 20
     }
   ],
   "equity_log": [
@@ -1279,6 +1287,13 @@
       "holding_value": 4967.8,
       "total_value": 7960.34,
       "return_pct": -0.469311
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 8605.960000000005,
+      "holding_value": 0,
+      "total_value": 8605.96,
+      "return_pct": -0.426269
     }
   ]
 }
