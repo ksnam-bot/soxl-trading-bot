@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T01:20:35.183387+00:00",
+  "generated_at": "2026-12-04T03:28:29.154529+00:00",
   "next_expected_close": {
     "date": "2026-12-04",
     "utc": "2026-12-04T21:00:00+00:00"
   },
   "fx_usdkrw": {
     "date": "2026-12-04",
-    "rate": 1315.58
+    "rate": 1316.39
   },
   "combined": {
     "cash": 19045.750000000007,
@@ -22,7 +22,7 @@
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
       "trading_date": "2026-12-03",
-      "close": 42.1,
+      "close": 47.62,
       "shares": 0,
       "cash": 8605.960000000005,
       "holding_value": 0,
@@ -58,7 +58,7 @@
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
       "trading_date": "2026-12-03",
-      "close": 42.1,
+      "close": 47.62,
       "shares": 0,
       "cash": 10439.79,
       "holding_value": 0,
