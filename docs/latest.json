@@ -1,93 +1,119 @@
 {
-  "generated_at": "2026-12-04T03:28:29.154529+00:00",
+  "generated_at": "2026-12-05T03:42:43.635148+00:00",
   "next_expected_close": {
-    "date": "2026-12-04",
-    "utc": "2026-12-04T21:00:00+00:00"
+    "date": "2026-12-07",
+    "utc": "2026-12-07T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-04",
-    "rate": 1316.39
+    "date": "2026-12-05",
+    "rate": 1322.7
   },
   "combined": {
-    "cash": 19045.750000000007,
-    "shares": 0,
-    "holding_value": 0,
-    "total_value": 19045.750000000007,
+    "cash": 15260.160000000007,
+    "shares": 99,
+    "holding_value": 3781.8,
+    "total_value": 19041.960000000006,
     "principal": 30000.0,
-    "return_pct": -0.3651416666666664
+    "return_pct": -0.36526799999999976
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-03",
-      "close": 47.62,
-      "shares": 0,
-      "cash": 8605.960000000005,
-      "holding_value": 0,
-      "total_value": 8605.960000000005,
+      "trading_date": "2026-12-04",
+      "close": 38.2,
+      "shares": 74,
+      "cash": 5776.3300000000045,
+      "holding_value": 2826.8,
+      "total_value": 8603.130000000005,
       "principal": 15000.0,
-      "return_pct": -0.426269333333333,
-      "filled_buy": null,
+      "return_pct": -0.42645799999999967,
+      "filled_buy": {
+        "slot": 1,
+        "buy_price": 38.2,
+        "qty": 74
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 1,
-        "for_date": "2026-12-04",
+        "slot": 2,
+        "for_date": "2026-12-07",
         "ladder": [
           {
-            "price": 52.38,
-            "qty": 60
+            "price": 39.230000000000004,
+            "qty": 80
           },
           {
-            "price": 47.17,
-            "qty": 7
+            "price": 35.12,
+            "qty": 10
           },
           {
-            "price": 42.71,
-            "qty": 7
+            "price": 31.6,
+            "qty": 10
           }
         ]
       },
-      "open_positions": []
+      "open_positions": [
+        {
+          "slot": 1,
+          "buy_date": "2026-12-04",
+          "buy_price": 38.2,
+          "qty": 74,
+          "target_price": 39.24,
+          "cutoff_date": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-03",
-      "close": 47.62,
-      "shares": 0,
-      "cash": 10439.79,
-      "holding_value": 0,
-      "total_value": 10439.79,
+      "trading_date": "2026-12-04",
+      "close": 38.2,
+      "shares": 25,
+      "cash": 9483.830000000002,
+      "holding_value": 955.0000000000001,
+      "total_value": 10438.830000000002,
       "principal": 15000.0,
-      "return_pct": -0.30401399999999995,
-      "filled_buy": null,
+      "return_pct": -0.3040779999999999,
+      "filled_buy": {
+        "slot": 1,
+        "buy_price": 38.2,
+        "qty": 25
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 1,
-        "for_date": "2026-12-04",
+        "slot": 2,
+        "for_date": "2026-12-07",
         "ladder": [
           {
-            "price": 47.61,
-            "qty": 21
+            "price": 38.19,
+            "qty": 41
           },
           {
-            "price": 45.39,
-            "qty": 2
+            "price": 34.04,
+            "qty": 5
           },
           {
-            "price": 41.75,
-            "qty": 2
+            "price": 30.7,
+            "qty": 5
           }
         ]
       },
-      "open_positions": []
+      "open_positions": [
+        {
+          "slot": 1,
+          "buy_date": "2026-12-04",
+          "buy_price": 38.2,
+          "qty": 25,
+          "target_price": 39.16,
+          "cutoff_date": "2026-12-18"
+        }
+      ]
     }
   ]
 }
