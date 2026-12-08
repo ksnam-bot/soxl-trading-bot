@@ -1,8 +1,8 @@
 {
   "portfolio_id": "jong_aggressive",
-  "as_of_date": "2026-12-04",
-  "cash": 5776.3300000000045,
-  "total_shares": 74,
+  "as_of_date": "2026-12-07",
+  "cash": 2770.9300000000044,
+  "total_shares": 164,
   "open_positions": [
     {
       "slot": 1,
@@ -14,16 +14,27 @@
       "target_price": 39.24,
       "cutoff_date": "2026-12-18",
       "buy_round": 20
+    },
+    {
+      "slot": 2,
+      "buy_date": "2026-12-07",
+      "buy_price": 33.36,
+      "qty": 90,
+      "cost": 3002.4,
+      "buy_fee": 3.0,
+      "target_price": 34.27,
+      "cutoff_date": "2026-12-21",
+      "buy_round": 20
     }
   ],
   "pending_order": {
-    "slot": 2,
-    "order_price": 39.230000000000004,
-    "seed": 3160.8614282857143,
-    "for_date": "2026-12-07"
+    "slot": 3,
+    "order_price": 34.260000000000005,
+    "seed": 2770.9300000000044,
+    "for_date": "2026-12-08"
   },
   "compounded_principal": null,
-  "total_day_index": 137,
+  "total_day_index": 138,
   "round_seed_history": {
     "11": 2653.635714,
     "12": 2721.771428285714,
@@ -907,6 +918,15 @@
       "qty": 74,
       "cost": 2826.8,
       "fee": 2.83
+    },
+    {
+      "date": "2026-12-07",
+      "type": "buy",
+      "slot": 2,
+      "price": 33.36,
+      "qty": 90,
+      "cost": 3002.4,
+      "fee": 3.0
     }
   ],
   "equity_log": [
@@ -1322,6 +1342,13 @@
       "holding_value": 2826.8,
       "total_value": 8603.13,
       "return_pct": -0.426458
+    },
+    {
+      "date": "2026-12-07",
+      "cash": 2770.9300000000044,
+      "holding_value": 5471.04,
+      "total_value": 8241.97,
+      "return_pct": -0.450535
     }
   ]
 }
