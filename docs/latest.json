@@ -1,53 +1,49 @@
 {
-  "generated_at": "2026-12-08T08:26:46.956892+00:00",
+  "generated_at": "2026-12-09T06:54:01.437049+00:00",
   "next_expected_close": {
-    "date": "2026-12-08",
-    "utc": "2026-12-08T21:00:00+00:00"
+    "date": "2026-12-09",
+    "utc": "2026-12-09T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-08",
-    "rate": 1322.51
+    "date": "2026-12-09",
+    "rate": 1320.38
   },
   "combined": {
-    "cash": 10718.670000000006,
-    "shares": 235,
-    "holding_value": 7839.6,
-    "total_value": 18558.270000000004,
+    "cash": 6077.740000000006,
+    "shares": 377,
+    "holding_value": 12309.05,
+    "total_value": 18386.790000000008,
     "principal": 30000.0,
-    "return_pct": -0.38139099999999987
+    "return_pct": -0.3871069999999997
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-07",
-      "close": 33.36,
-      "shares": 164,
-      "cash": 2770.9300000000044,
-      "holding_value": 5471.04,
-      "total_value": 8241.970000000005,
+      "trading_date": "2026-12-08",
+      "close": 32.65,
+      "shares": 244,
+      "cash": 156.32000000000426,
+      "holding_value": 7966.6,
+      "total_value": 8122.920000000005,
       "principal": 15000.0,
-      "return_pct": -0.450535333333333,
-      "filled_buy": null,
+      "return_pct": -0.4584719999999997,
+      "filled_buy": {
+        "slot": 3,
+        "buy_price": 32.65,
+        "qty": 80
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 3,
-        "for_date": "2026-12-08",
+        "slot": 4,
+        "for_date": "2026-12-09",
         "ladder": [
           {
-            "price": 34.260000000000005,
-            "qty": 80
-          },
-          {
-            "price": 30.78,
-            "qty": 10
-          },
-          {
-            "price": 27.7,
-            "qty": 10
+            "price": 33.53,
+            "qty": 4
           }
         ]
       },
@@ -67,6 +63,14 @@
           "qty": 90,
           "target_price": 34.27,
           "cutoff_date": "2026-12-21"
+        },
+        {
+          "slot": 3,
+          "buy_date": "2026-12-08",
+          "buy_price": 32.65,
+          "qty": 80,
+          "target_price": 33.54,
+          "cutoff_date": "2026-12-22"
         }
       ]
     },
@@ -74,32 +78,36 @@
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-07",
-      "close": 33.36,
-      "shares": 71,
-      "cash": 7947.740000000002,
-      "holding_value": 2368.56,
-      "total_value": 10316.300000000001,
+      "trading_date": "2026-12-08",
+      "close": 32.65,
+      "shares": 133,
+      "cash": 5921.420000000002,
+      "holding_value": 4342.45,
+      "total_value": 10263.870000000003,
       "principal": 15000.0,
-      "return_pct": -0.3122466666666666,
-      "filled_buy": null,
+      "return_pct": -0.3157419999999998,
+      "filled_buy": {
+        "slot": 3,
+        "buy_price": 32.65,
+        "qty": 62
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 3,
-        "for_date": "2026-12-08",
+        "slot": 4,
+        "for_date": "2026-12-09",
         "ladder": [
           {
-            "price": 33.35,
-            "qty": 62
+            "price": 32.64,
+            "qty": 63
           },
           {
-            "price": 30.26,
+            "price": 29.82,
             "qty": 7
           },
           {
-            "price": 27.47,
+            "price": 27.11,
             "qty": 7
           }
         ]
@@ -120,6 +128,14 @@
           "qty": 46,
           "target_price": 34.2,
           "cutoff_date": "2026-12-21"
+        },
+        {
+          "slot": 3,
+          "buy_date": "2026-12-08",
+          "buy_price": 32.65,
+          "qty": 62,
+          "target_price": 33.47,
+          "cutoff_date": "2026-12-22"
         }
       ]
     }
