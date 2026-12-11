@@ -1,53 +1,57 @@
 {
-  "generated_at": "2026-12-10T11:24:45.922436+00:00",
+  "generated_at": "2026-12-11T11:38:59.678265+00:00",
   "next_expected_close": {
-    "date": "2026-12-10",
-    "utc": "2026-12-10T21:00:00+00:00"
+    "date": "2026-12-11",
+    "utc": "2026-12-11T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-10",
-    "rate": 1321.34
+    "date": "2026-12-11",
+    "rate": 1324.04
   },
   "combined": {
-    "cash": 16089.420000000006,
-    "shares": 99,
-    "holding_value": 3568.95,
-    "total_value": 19658.370000000006,
+    "cash": 11470.240000000005,
+    "shares": 250,
+    "holding_value": 7639.999999999999,
+    "total_value": 19110.240000000005,
     "principal": 30000.0,
-    "return_pct": -0.3447209999999998
+    "return_pct": -0.3629919999999998
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-09",
-      "close": 36.05,
-      "shares": 74,
-      "cash": 6278.570000000004,
-      "holding_value": 2667.7,
-      "total_value": 8946.270000000004,
+      "trading_date": "2026-12-10",
+      "close": 30.56,
+      "shares": 176,
+      "cash": 3158.3300000000045,
+      "holding_value": 5378.5599999999995,
+      "total_value": 8536.890000000003,
       "principal": 15000.0,
-      "return_pct": -0.4035819999999997,
-      "filled_buy": null,
+      "return_pct": -0.4308739999999998,
+      "filled_buy": {
+        "slot": 2,
+        "buy_price": 30.56,
+        "qty": 102
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 2,
-        "for_date": "2026-12-10",
+        "slot": 3,
+        "for_date": "2026-12-11",
         "ladder": [
           {
-            "price": 39.230000000000004,
-            "qty": 82
+            "price": 31.38,
+            "qty": 100
           },
           {
-            "price": 35.07,
-            "qty": 10
+            "price": 28.19,
+            "qty": 12
           },
           {
-            "price": 31.63,
-            "qty": 10
+            "price": 25.47,
+            "qty": 12
           }
         ]
       },
@@ -59,6 +63,14 @@
           "qty": 74,
           "target_price": 39.24,
           "cutoff_date": "2026-12-18"
+        },
+        {
+          "slot": 2,
+          "buy_date": "2026-12-10",
+          "buy_price": 30.56,
+          "qty": 102,
+          "target_price": 31.39,
+          "cutoff_date": "2026-12-24"
         }
       ]
     },
@@ -66,33 +78,37 @@
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-09",
-      "close": 36.05,
-      "shares": 25,
-      "cash": 9810.850000000002,
-      "holding_value": 901.2499999999999,
-      "total_value": 10712.100000000002,
+      "trading_date": "2026-12-10",
+      "close": 30.56,
+      "shares": 74,
+      "cash": 8311.910000000002,
+      "holding_value": 2261.4399999999996,
+      "total_value": 10573.350000000002,
       "principal": 15000.0,
-      "return_pct": -0.28585999999999984,
-      "filled_buy": null,
+      "return_pct": -0.2951099999999999,
+      "filled_buy": {
+        "slot": 2,
+        "buy_price": 30.56,
+        "qty": 49
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 2,
-        "for_date": "2026-12-10",
+        "slot": 3,
+        "for_date": "2026-12-11",
         "ladder": [
           {
-            "price": 36.04,
-            "qty": 44
+            "price": 30.55,
+            "qty": 70
           },
           {
-            "price": 32.95,
-            "qty": 5
+            "price": 27.6,
+            "qty": 8
           },
           {
-            "price": 29.9,
-            "qty": 5
+            "price": 25.03,
+            "qty": 8
           }
         ]
       },
@@ -104,6 +120,14 @@
           "qty": 25,
           "target_price": 39.16,
           "cutoff_date": "2026-12-18"
+        },
+        {
+          "slot": 2,
+          "buy_date": "2026-12-10",
+          "buy_price": 30.56,
+          "qty": 49,
+          "target_price": 31.33,
+          "cutoff_date": "2026-12-24"
         }
       ]
     }
