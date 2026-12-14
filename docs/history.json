@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-11T22:17:14.843274+00:00",
+  "generated_at": "2026-12-14T23:11:31.435204+00:00",
   "entries": [
+    {
+      "date": "2026-12-14",
+      "type": "buy",
+      "slot": 2,
+      "price": 30.71,
+      "qty": 48,
+      "cost": 1474.08,
+      "fee": 1.47,
+      "portfolio_id": "maemae_stable",
+      "portfolio_label": "안정형"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "buy",
+      "slot": 2,
+      "price": 30.71,
+      "qty": 96,
+      "cost": 2948.16,
+      "fee": 2.95,
+      "portfolio_id": "jong_aggressive",
+      "portfolio_label": "공격형"
+    },
     {
       "date": "2026-12-11",
       "type": "sell",
