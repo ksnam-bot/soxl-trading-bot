@@ -1,8 +1,8 @@
 {
   "portfolio_id": "maemae_stable",
-  "as_of_date": "2026-12-14",
-  "cash": 8487.440000000002,
-  "total_shares": 73,
+  "as_of_date": "2026-12-15",
+  "cash": 6345.360000000002,
+  "total_shares": 144,
   "open_positions": [
     {
       "slot": 1,
@@ -25,16 +25,27 @@
       "target_price": 31.48,
       "cutoff_date": "2026-12-29",
       "buy_round": null
+    },
+    {
+      "slot": 3,
+      "buy_date": "2026-12-15",
+      "buy_price": 30.14,
+      "qty": 71,
+      "cost": 2139.94,
+      "buy_fee": 2.14,
+      "target_price": 30.9,
+      "cutoff_date": "2026-12-30",
+      "buy_round": null
     }
   ],
   "pending_order": {
-    "slot": 3,
-    "order_price": 30.7,
+    "slot": 4,
+    "order_price": 30.13,
     "seed": 2183.79,
-    "for_date": "2026-12-15"
+    "for_date": "2026-12-16"
   },
   "compounded_principal": 10918.949999999999,
-  "total_day_index": 68,
+  "total_day_index": 69,
   "round_seed_history": {},
   "round_profit_history": {},
   "history": [
@@ -754,6 +765,15 @@
       "qty": 48,
       "cost": 1474.08,
       "fee": 1.47
+    },
+    {
+      "date": "2026-12-15",
+      "type": "buy",
+      "slot": 3,
+      "price": 30.14,
+      "qty": 71,
+      "cost": 2139.94,
+      "fee": 2.14
     }
   ],
   "equity_log": [
@@ -1232,6 +1252,13 @@
       "holding_value": 2241.83,
       "total_value": 10729.27,
       "return_pct": -0.284715
+    },
+    {
+      "date": "2026-12-15",
+      "cash": 6345.360000000002,
+      "holding_value": 4340.16,
+      "total_value": 10685.52,
+      "return_pct": -0.287632
     }
   ]
 }
