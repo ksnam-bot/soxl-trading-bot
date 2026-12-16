@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T21:59:37.938484+00:00",
+  "generated_at": "2026-12-16T01:28:06.199970+00:00",
   "next_expected_close": {
     "date": "2026-12-16",
     "utc": "2026-12-16T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-15",
-    "rate": 1339.8101
+    "date": "2026-12-16",
+    "rate": 1350.58
   },
   "combined": {
     "cash": 6912.180000000007,
     "shares": 416,
-    "holding_value": 12538.24,
-    "total_value": 19450.420000000006,
+    "holding_value": 12775.359999999999,
+    "total_value": 19687.540000000005,
     "principal": 30000.0,
-    "return_pct": -0.3516526666666665
+    "return_pct": -0.34374866666666654
   },
   "portfolios": [
     {
@@ -22,18 +22,14 @@
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
       "trading_date": "2026-12-15",
-      "close": 30.14,
+      "close": 30.71,
       "shares": 272,
       "cash": 566.8200000000043,
-      "holding_value": 8198.08,
-      "total_value": 8764.900000000005,
+      "holding_value": 8353.119999999999,
+      "total_value": 8919.940000000002,
       "principal": 15000.0,
-      "return_pct": -0.415673333333333,
-      "filled_buy": {
-        "slot": 3,
-        "buy_price": 30.14,
-        "qty": 102
-      },
+      "return_pct": -0.40533733333333316,
+      "filled_buy": null,
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
@@ -87,18 +83,14 @@
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
       "trading_date": "2026-12-15",
-      "close": 30.14,
+      "close": 30.71,
       "shares": 144,
       "cash": 6345.360000000002,
-      "holding_value": 4340.16,
-      "total_value": 10685.520000000002,
+      "holding_value": 4422.24,
+      "total_value": 10767.600000000002,
       "principal": 15000.0,
-      "return_pct": -0.28763199999999983,
-      "filled_buy": {
-        "slot": 3,
-        "buy_price": 30.14,
-        "qty": 71
-      },
+      "return_pct": -0.28215999999999986,
+      "filled_buy": null,
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
