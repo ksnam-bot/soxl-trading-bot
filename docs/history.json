@@ -1,6 +1,40 @@
 {
-  "generated_at": "2026-12-17T02:37:08.998127+00:00",
+  "generated_at": "2026-12-18T02:36:01.065253+00:00",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "type": "sell",
+      "slot": 1,
+      "buy_date": "2026-12-04",
+      "buy_price": 38.2,
+      "price": 45.1,
+      "qty": 25,
+      "proceeds": 1127.5,
+      "fee": 1.15,
+      "profit": 170.39,
+      "profit_pct": 0.180628,
+      "reason": "target",
+      "buy_round": null,
+      "portfolio_id": "maemae_stable",
+      "portfolio_label": "안정형"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "sell",
+      "slot": 1,
+      "buy_date": "2026-12-04",
+      "buy_price": 38.2,
+      "price": 45.1,
+      "qty": 74,
+      "proceeds": 3337.4,
+      "fee": 3.41,
+      "profit": 504.36,
+      "profit_pct": 0.180628,
+      "reason": "target",
+      "buy_round": 20,
+      "portfolio_id": "jong_aggressive",
+      "portfolio_label": "공격형"
+    },
     {
       "date": "2026-12-16",
       "type": "sell",
