@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-18T02:36:01.065253+00:00",
+  "generated_at": "2026-12-19T05:35:45.300381+00:00",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "type": "buy",
+      "slot": 1,
+      "price": 45.27,
+      "qty": 65,
+      "cost": 2942.55,
+      "fee": 2.94,
+      "portfolio_id": "jong_aggressive",
+      "portfolio_label": "공격형"
+    },
     {
       "date": "2026-12-17",
       "type": "sell",
