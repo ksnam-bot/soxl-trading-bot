@@ -1,52 +1,56 @@
 {
-  "generated_at": "2026-12-19T08:21:50.568315+00:00",
+  "generated_at": "2026-12-22T03:24:36.405045+00:00",
   "next_expected_close": {
-    "date": "2026-12-21",
-    "utc": "2026-12-21T21:00:00+00:00"
+    "date": "2026-12-22",
+    "utc": "2026-12-22T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-19",
-    "rate": 1347.0
+    "date": "2026-12-22",
+    "rate": 1337.98
   },
   "combined": {
-    "cash": 19814.72000000001,
-    "shares": 65,
-    "holding_value": 2942.55,
-    "total_value": 22757.270000000008,
+    "cash": 15474.860000000006,
+    "shares": 163,
+    "holding_value": 7211.12,
+    "total_value": 22685.980000000007,
     "principal": 30000.0,
-    "return_pct": -0.24142433333333307
+    "return_pct": -0.24380066666666644
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-18",
-      "close": 45.27,
-      "shares": 65,
-      "cash": 8068.140000000005,
-      "holding_value": 2942.55,
-      "total_value": 11010.690000000006,
+      "trading_date": "2026-12-21",
+      "close": 44.24,
+      "shares": 138,
+      "cash": 4835.390000000005,
+      "holding_value": 6105.12,
+      "total_value": 10940.510000000006,
       "principal": 15000.0,
-      "return_pct": -0.2659539999999996,
-      "filled_buy": null,
+      "return_pct": -0.2706326666666663,
+      "filled_buy": {
+        "slot": 2,
+        "buy_price": 44.24,
+        "qty": 73
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 2,
-        "for_date": "2026-12-21",
+        "slot": 3,
+        "for_date": "2026-12-22",
         "ladder": [
           {
-            "price": 46.49,
-            "qty": 73
+            "price": 45.43,
+            "qty": 75
           },
           {
-            "price": 41.81,
+            "price": 40.81,
             "qty": 9
           },
           {
-            "price": 37.67,
+            "price": 36.86,
             "qty": 9
           }
         ]
@@ -59,6 +63,14 @@
           "qty": 65,
           "target_price": 46.5,
           "cutoff_date": "2027-01-05"
+        },
+        {
+          "slot": 2,
+          "buy_date": "2026-12-21",
+          "buy_price": 44.24,
+          "qty": 73,
+          "target_price": 45.44,
+          "cutoff_date": "2027-01-06"
         }
       ]
     },
@@ -66,37 +78,50 @@
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-18",
-      "close": 45.27,
-      "shares": 0,
-      "cash": 11746.580000000002,
-      "holding_value": 0,
-      "total_value": 11746.580000000002,
+      "trading_date": "2026-12-21",
+      "close": 44.24,
+      "shares": 25,
+      "cash": 10639.470000000001,
+      "holding_value": 1106.0,
+      "total_value": 11745.470000000001,
       "principal": 15000.0,
-      "return_pct": -0.21689466666666654,
-      "filled_buy": null,
+      "return_pct": -0.2169686666666666,
+      "filled_buy": {
+        "slot": 1,
+        "buy_price": 44.24,
+        "qty": 25
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 1,
-        "for_date": "2026-12-21",
+        "slot": 2,
+        "for_date": "2026-12-22",
         "ladder": [
           {
-            "price": 45.26,
-            "qty": 25
+            "price": 44.23,
+            "qty": 39
           },
           {
-            "price": 41.95,
-            "qty": 3
+            "price": 40.97,
+            "qty": 4
           },
           {
-            "price": 37.89,
-            "qty": 3
+            "price": 37.48,
+            "qty": 4
           }
         ]
       },
-      "open_positions": []
+      "open_positions": [
+        {
+          "slot": 1,
+          "buy_date": "2026-12-21",
+          "buy_price": 44.24,
+          "qty": 25,
+          "target_price": 45.35,
+          "cutoff_date": "2027-01-06"
+        }
+      ]
     }
   ]
 }
