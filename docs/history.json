@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-22T03:24:36.405721+00:00",
+  "generated_at": "2026-12-24T02:49:55.308410+00:00",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "type": "sell",
+      "slot": 2,
+      "buy_date": "2026-12-22",
+      "buy_price": 38.15,
+      "price": 40.05,
+      "qty": 43,
+      "proceeds": 1722.15,
+      "fee": 1.76,
+      "profit": 78.3,
+      "profit_pct": 0.049803,
+      "reason": "target",
+      "buy_round": null,
+      "portfolio_id": "maemae_stable",
+      "portfolio_label": "안정형"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "sell",
+      "slot": 3,
+      "buy_date": "2026-12-22",
+      "buy_price": 38.15,
+      "price": 40.05,
+      "qty": 84,
+      "proceeds": 3364.2,
+      "fee": 3.43,
+      "profit": 152.97,
+      "profit_pct": 0.049803,
+      "reason": "target",
+      "buy_round": 22,
+      "portfolio_id": "jong_aggressive",
+      "portfolio_label": "공격형"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "buy",
+      "slot": 2,
+      "price": 38.15,
+      "qty": 43,
+      "cost": 1640.45,
+      "fee": 1.64,
+      "portfolio_id": "maemae_stable",
+      "portfolio_label": "안정형"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "buy",
+      "slot": 3,
+      "price": 38.15,
+      "qty": 84,
+      "cost": 3204.6,
+      "fee": 3.2,
+      "portfolio_id": "jong_aggressive",
+      "portfolio_label": "공격형"
+    },
     {
       "date": "2026-12-21",
       "type": "buy",
