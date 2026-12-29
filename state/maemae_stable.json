@@ -1,6 +1,6 @@
 {
   "portfolio_id": "maemae_stable",
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-28",
   "cash": 9010.18,
   "total_shares": 69,
   "open_positions": [
@@ -29,12 +29,12 @@
   ],
   "pending_order": {
     "slot": 3,
-    "order_price": 38.76,
+    "order_price": 39.63,
     "seed": 2364.9759999999997,
-    "for_date": "2026-12-28"
+    "for_date": "2026-12-29"
   },
   "compounded_principal": 11824.879999999997,
-  "total_day_index": 76,
+  "total_day_index": 77,
   "round_seed_history": {},
   "round_profit_history": {},
   "history": [
@@ -1384,6 +1384,13 @@
       "holding_value": 2675.13,
       "total_value": 11685.31,
       "return_pct": -0.220979
+    },
+    {
+      "date": "2026-12-28",
+      "cash": 9010.18,
+      "holding_value": 2735.16,
+      "total_value": 11745.34,
+      "return_pct": -0.216977
     }
   ]
 }
