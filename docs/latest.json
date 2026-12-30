@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-29T04:48:02.017468+00:00",
+  "generated_at": "2026-12-30T02:51:59.124380+00:00",
   "next_expected_close": {
-    "date": "2026-12-29",
-    "utc": "2026-12-29T21:00:00+00:00"
+    "date": "2026-12-30",
+    "utc": "2026-12-30T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-29",
-    "rate": 1330.86
+    "date": "2026-12-30",
+    "rate": 1335.47
   },
   "combined": {
-    "cash": 9034.120000000006,
-    "shares": 334,
-    "holding_value": 13239.76,
-    "total_value": 22273.880000000005,
+    "cash": 6837.130000000006,
+    "shares": 393,
+    "holding_value": 14619.6,
+    "total_value": 21456.730000000007,
     "principal": 30000.0,
-    "return_pct": -0.2575373333333332
+    "return_pct": -0.2847756666666664
   },
   "portfolios": [
     {
       "id": "jong_aggressive",
       "name": "종사종팔 V4 (공격형)",
       "short_label": "공격형",
-      "trading_date": "2026-12-28",
-      "close": 39.64,
+      "trading_date": "2026-12-29",
+      "close": 37.2,
       "shares": 265,
       "cash": 23.940000000005284,
-      "holding_value": 10504.6,
-      "total_value": 10528.540000000006,
+      "holding_value": 9858.0,
+      "total_value": 9881.940000000006,
       "principal": 15000.0,
-      "return_pct": -0.29809733333333294,
+      "return_pct": -0.3412039999999996,
       "filled_buy": null,
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
         "slot": 5,
-        "for_date": "2026-12-29",
+        "for_date": "2026-12-30",
         "ladder": [
           {
             "price": 39.81,
@@ -82,32 +82,36 @@
       "id": "maemae_stable",
       "name": "4989 매매법 (안정형)",
       "short_label": "안정형",
-      "trading_date": "2026-12-28",
-      "close": 39.64,
-      "shares": 69,
-      "cash": 9010.18,
-      "holding_value": 2735.16,
-      "total_value": 11745.34,
+      "trading_date": "2026-12-29",
+      "close": 37.2,
+      "shares": 128,
+      "cash": 6813.1900000000005,
+      "holding_value": 4761.6,
+      "total_value": 11574.79,
       "principal": 15000.0,
-      "return_pct": -0.21697733333333333,
-      "filled_buy": null,
+      "return_pct": -0.22834733333333326,
+      "filled_buy": {
+        "slot": 3,
+        "buy_price": 37.2,
+        "qty": 59
+      },
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
       "pending_order": {
-        "slot": 3,
-        "for_date": "2026-12-29",
+        "slot": 4,
+        "for_date": "2026-12-30",
         "ladder": [
           {
-            "price": 39.63,
-            "qty": 59
+            "price": 37.19,
+            "qty": 63
           },
           {
-            "price": 35.83,
+            "price": 33.78,
             "qty": 7
           },
           {
-            "price": 32.39,
+            "price": 30.71,
             "qty": 7
           }
         ]
@@ -128,6 +132,14 @@
           "qty": 44,
           "target_price": 39.74,
           "cutoff_date": "2027-01-11"
+        },
+        {
+          "slot": 3,
+          "buy_date": "2026-12-29",
+          "buy_price": 37.2,
+          "qty": 59,
+          "target_price": 38.13,
+          "cutoff_date": "2027-01-13"
         }
       ]
     }

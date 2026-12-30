@@ -1,6 +1,6 @@
 {
   "portfolio_id": "jong_aggressive",
-  "as_of_date": "2026-12-28",
+  "as_of_date": "2026-12-29",
   "cash": 23.940000000005284,
   "total_shares": 265,
   "open_positions": [
@@ -53,10 +53,10 @@
     "slot": 5,
     "order_price": 39.81,
     "seed": 23.940000000005284,
-    "for_date": "2026-12-29"
+    "for_date": "2026-12-30"
   },
   "compounded_principal": null,
-  "total_day_index": 152,
+  "total_day_index": 153,
   "round_seed_history": {
     "11": 2653.635714,
     "12": 2721.771428285714,
@@ -1659,6 +1659,13 @@
       "holding_value": 10504.6,
       "total_value": 10528.54,
       "return_pct": -0.298097
+    },
+    {
+      "date": "2026-12-29",
+      "cash": 23.940000000005284,
+      "holding_value": 9858.0,
+      "total_value": 9881.94,
+      "return_pct": -0.341204
     }
   ]
 }
