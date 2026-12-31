@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-30T02:51:59.125131+00:00",
+  "generated_at": "2026-12-31T02:52:13.439505+00:00",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "type": "buy",
+      "slot": 4,
+      "price": 35.42,
+      "qty": 63,
+      "cost": 2231.46,
+      "fee": 2.23,
+      "portfolio_id": "maemae_stable",
+      "portfolio_label": "안정형"
+    },
     {
       "date": "2026-12-29",
       "type": "buy",
