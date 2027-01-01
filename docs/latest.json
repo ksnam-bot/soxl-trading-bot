@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T02:58:38.163436+00:00",
+  "generated_at": "2027-01-01T03:54:56.982123+00:00",
   "next_expected_close": {
     "date": "2027-01-04",
     "utc": "2027-01-04T21:00:00+00:00"
   },
   "fx_usdkrw": {
-    "date": "2026-12-31",
-    "rate": 1333.61
+    "date": "2027-01-01",
+    "rate": 1326.8
   },
   "combined": {
     "cash": 2916.7500000000055,
@@ -90,11 +90,7 @@
       "total_value": 11014.51,
       "principal": 15000.0,
       "return_pct": -0.26569933333333334,
-      "filled_buy": {
-        "slot": 5,
-        "buy_price": 33.7,
-        "qty": 50
-      },
+      "filled_buy": null,
       "unfilled_buy_price": null,
       "sells": [],
       "no_open_slot_today": false,
